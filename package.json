@@ -1,0 +1,34 @@
+{
+  "name": "quiz-maker",
+  "version": "1.0.0",
+  "description": "A comprehensive web-based quiz application that allows administrators to create and manage quizzes, while students can take quizzes and view their results.",
+  "main": "pages/admin-login.html",
+  "scripts": {
+    "start": "serve .",
+    "dev": "serve . -l 3000",
+    "build": "echo 'No build process needed for static files'",
+    "test": "echo 'No tests specified yet'"
+  },
+  "keywords": [
+    "quiz",
+    "education",
+    "testing",
+    "web-app",
+    "javascript",
+    "html",
+    "css"
+  ],
+  "author": "Hemant",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hemant3991/quiz-maker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hemant3991/quiz-maker/issues"
+  },
+  "homepage": "https://github.com/hemant3991/quiz-maker#readme"
+}
